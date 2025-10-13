@@ -42,7 +42,7 @@ const updateExchangeRate=async()=>{
     let finalAmount= amountval * rate;
     msg.innerText=`${amountval} ${fromCurr.value} = ${finalAmount} ${toCurr.value}`
 };
-const updateflag=(element)=>
+const updateflag=(element)=>{
     let currcode=element.value;
     let countrycode=countryList[currcode];
     let newsrc=`https://flagsapi.com/${countrycode}/flat/64.png`
