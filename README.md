@@ -29,3 +29,6 @@ Fetches real-time exchange rates from a public API and updates the conversion dy
 - HTML  
 - CSS  
 - JavaScript
+
+##Live Demo:
+https://tanisharse.github.io/currency-converter/
